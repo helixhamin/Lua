@@ -9,13 +9,13 @@ No other addon is required. Use English Windower resources.
 ## Client book
 
 Enter one command per slot on Ctrl for BLU main. For /BLU use Alt, change
-slot 1 to `/console exec Macros/BLU/SJBLUAbilities.txt` and skip 7. Only
+slot 1 to `/console exec Macros/BLU/SJBLUAbilities.txt` and skip 2 and 7. Only
 use affinity pages when your server grants the corresponding abilities.
 
 | Slot | Command |
 |---|---|
 | 1 | `/console exec Macros/BLU/BLUAbilities.txt` |
-| 2 | Reserved |
+| 2 | `/console wsmacros` (separate optional addon) |
 | 3 | `/console blumacros physical` |
 | 4 | `/console blumacros magic` |
 | 5 | `/console blumacros support` |
